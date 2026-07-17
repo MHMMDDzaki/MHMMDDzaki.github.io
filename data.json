@@ -1,0 +1,141 @@
+{
+  "personal_information": {
+    "name": "MUHAMMAD DZAKI",
+    "title": "IT Analyst | Software Engineer",
+    "email": "dzakibs@gmail.com",
+    "phone": "+6281387370807",
+    "location": "Jakarta, Indonesia",
+    "linkedin": "linkedin.com/in/muhammad-dzaki-796a7b227/",
+    "github": "https://github.com/MHMMDDzaki"
+  },
+  "summary": "Informatics graduate with a strong foundation in front-end development. Proficient in JavaScript and its frameworks, I am passionate about building responsive and user-friendly web experiences. Based in Jakarta, I am actively seeking a role where I can contribute my skills and grow within the tech industry.",
+  "skills": {
+    "technical": [
+      "./public/icon/express.svg",
+      "./public/icon/flutter.svg",
+      "./public/icon/angular.svg",
+      "./public/icon/reactjs.svg",
+      "./public/icon/gcp.svg",
+      "./public/icon/aws.svg",
+      "./public/icon/firebase.svg",
+      "./public/icon/php.svg"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Teamwork",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science of Information Technology",
+      "institution": "UPN Veteran Yogyakarta - DI Yogyakarta, Indonesia",
+      "duration_start": "Sep 2020",
+      "duration_end": "Sep 2025"
+    },
+    {
+      "degree": "Exchange Student - Artificial Intelligence",
+      "institution": "Multimedia University (MMU), Cyberjaya Malaysia",
+      "duration_start": "Jan 2022",
+      "duration_end": "Jun 2022",
+      "highlights": [
+        "Completed an intensive program on the fundamentals of AI development, focusing on data preprocessing, pattern recognition, and model training.",
+        "Developed a sound classification model, demonstrating practical skills in applying machine learning methodologies."
+      ]
+    }
+  ],
+  "work_experience": [
+    {
+      "title": "IT Analyst",
+      "company": "PT Medco Energi Internasional Tbk",
+      "location": "Jakarta, Indonesia",
+      "duration_start": "Jan 2026",
+      "duration_end": "Present",
+      "responsibilities": [
+        "Managed and maintained production, blending, and asset-related data to ensure data accuracy, consistency, and availability for operational reporting requirements.",
+        "Developed and optimized data collection forms and workflows within the Business Process Management (BPM) platform to streamline data entry, validation, and reporting processes.",
+        "Leveraged Microsoft Excel, Power Query, and Power BI to perform data cleansing, transformation, analysis, and dashboard development for monitoring key operational and asset performance indicators."
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Himalaya Wellness Indonesia",
+      "location": "Jakarta, Indonesia | APAC",
+      "duration_start": "Sep 2025",
+      "duration_end": "Jan 2026",
+      "responsibilities": [
+        "Architected and developed an employee management system using Microsoft Power Platform, centralizing workforce data and streamlining business operations through digital transformation initiatives.",
+        "Automated business-critical operations and integrated data management processes, significantly improving efficiency, data consistency, and process visibility.",
+        "Managed system administration and enterprise productivity tools, including Microsoft 365 services, user access management, software deployment, and shared infrastructure configuration to support day-to-day operations."
+      ]
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "BPPTKG",
+      "location": "DI Yogyakarta, Indonesia",
+      "duration_start": "Jan 2025",
+      "duration_end": "Sep 2025",
+      "responsibilities": [
+        "Led the end-to-end design process by creating 5 wireframes and interactive Figma prototypes, transforming stakeholder requirements into a clear product roadmap that accelerated development and reduced implementation rework.",
+        "Architected and developed a scalable backend using Express.js and TypeScript, delivering 12 RESTful APIs for authentication, user management, alarm configuration, and seamless integration with BPPTKG operational systems.",
+        "Engineered and deployed a Flutter-based mobile application for real-time volcanic monitoring, incorporating custom kiosk mode functionality, secure device controls, and continuous data visualization for field operations.",
+        "Designed and implemented a configurable early warning system with real-time notifications, threshold-based alarm triggers, and centralized configuration management, enabling rapid detection and response to critical volcanic activity events."
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Zettabyte Pte Ltd",
+      "location": "Indonesia",
+      "duration_start": "Feb 2024",
+      "duration_end": "Dec 2024",
+      "responsibilities": [
+        "Investigated and resolved complex application defects within an Angular codebase, collaborating with developers to identify root causes and implement sustainable solutions.",
+        "Optimized data exchange between frontend and backend services using GraphQL, enhancing application responsiveness and supporting scalable feature development.",
+        "Developed and maintained end-to-end testing strategies, test cases, and quality assurance documentation to validate critical business workflows and system requirements.",
+        "Engineered a Cypress-based automation testing solution that standardized regression testing, improved software reliability, and enabled faster, more confident application releases."
+      ]
+    },
+    {
+      "title": "Jr Web and Cloud Engineer",
+      "company": "Bangkit Academy",
+      "location": "Indonesia",
+      "duration_start": "Feb 2023",
+      "duration_end": "Aug 2023",
+      "responsibilities": [
+        "Completed an intensive backend development and cloud engineering training program, gaining hands-on experience with Google Cloud Platform (GCP) services including Cloud Run, Firebase, Identity and Access Management (IAM), Cloud Build, and cloud-native application deployment.",
+        "Designed, developed, and deployed a full-stack web application on Google Cloud, leveraging Cloud Run for scalable serverless deployment and Firebase for real-time data storage, authentication, and application management.",
+        "Engineered a robust backend using Node.js and RESTful API architecture, implementing secure CRUD operations, request validation, authentication workflows, and seamless integration with cloud-based services.",
+        "Applied modern software engineering and cloud-native development practices commonly adopted by leading technology companies such as Gojek, Tokopedia, and Traveloka, focusing on scalability, maintainability, deployment automation, and production-ready application design."
+      ]
+    }
+  ],
+  "organizational_experience": [
+    {
+      "title": "Web and Cloud Curriculum",
+      "organization": "Google Developer Student Club UPNVY - Yogyakarta",
+      "duration_start": "Oct 2022",
+      "duration_end": "Jun 2023",
+      "description": "College Community Supported by Google Developer",
+      "responsibilities": [
+        "Designed and developed a structured Web Development and Cloud Computing curriculum covering modern frontend, backend, cloud deployment, and software engineering fundamentals for Google Developer Student Club members.",
+        "Delivered technical workshops, mentoring sessions, and hands-on learning activities, guiding members through practical projects involving web technologies, cloud platforms, and industry-standard development workflows.",
+        "Created educational materials, learning roadmaps, and project-based exercises to help members strengthen their technical skills, apply cloud-native development concepts, and build production-ready applications."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Monster Hunter Wilds Companion",
+      "year": "2026",
+      "url": "http://43.156.187.175/mhwilds-companion/",
+      "description": "A companion web app for Monster Hunter Wilds, giving players quick reference to monsters, weapons, and gear data."
+    },
+    {
+      "name": "Tiktok-Clone",
+      "year": "2026",
+      "url": "http://43.156.187.175/tiktok-clone/profile/dzaki",
+      "description": "A TikTok clone featuring a short-form video feed, user profiles, and social interactions."
+    }
+  ]
+}

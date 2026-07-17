@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# raw source originals — not part of the shipped site (93 MB). The compressed,
+# served versions live in public/asset/. Remove this line to version them.
+assets-src/
+
+# vite
+.vite/
+*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+logs/
+
+# env
+.env
+.env.*
+!.env.example
+
+# editor / tooling
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
